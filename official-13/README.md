@@ -20,6 +20,10 @@ Open a notebook using Google Colab, choose a CPU Python runtime, and run the sin
 | 12 | Real-time model response and deadline assessment | [Open in Colab](https://colab.research.google.com/github/adityaankana1807/embedded-ai/blob/main/official-13/Experiment_12_real_time_model_response_and_deadline_assessment.ipynb) · [source](Experiment_12_real_time_model_response_and_deadline_assessment.ipynb) | [Notes](Experiment_12_real_time_model_response_and_deadline_assessment_Detailed_Notes.md) |
 | 13 | Lightweight machine learning for obstacle-aware navigation | [Open in Colab](https://colab.research.google.com/github/adityaankana1807/embedded-ai/blob/main/official-13/Experiment_13_lightweight_machine_learning_for_obstacle_aware_navigation.ipynb) · [source](Experiment_13_lightweight_machine_learning_for_obstacle_aware_navigation.ipynb) | [Notes](Experiment_13_lightweight_machine_learning_for_obstacle_aware_navigation_Detailed_Notes.md) |
 
+## Student workbook
+
+[Download the 84-page printable PDF](Embedded_AI_and_Edge_Computing_Student_Workbook_24CS02HF.pdf). Contains the 50-mark assessment format, handwritten response spaces, questions, program, observation table and viva for every official practical.
+
 ## References
 - Official course handout: Embedded AI and Edge Computing (24CS02HF), 2026–27 Even Semester, practical list and CO mapping, pp. 24–25.
 - Google Colab FAQ: https://research.google.com/colaboratory/faq.html
