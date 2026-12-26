@@ -1,0 +1,124 @@
+01: PASS
+0 0 0 background background
+0 0 1 red red
+0 1 0 red red
+0 1 1 background background
+1 0 0 green green
+1 0 1 background background
+1 1 0 green green
+1 1 1 green green
+2 0 0 background background
+2 0 1 background background
+2 1 0 red red
+2 1 1 background background
+Tile accuracy: 1.0
+
+
+02: PASS
+0 25.0 OFF
+1 28.0 OFF
+2 30.0 ON
+3 31.0 ON
+4 29.0 ON
+5 28.0 ON
+6 27.0 OFF
+7 26.0 OFF
+8 SENSOR ERROR: hold previous state
+8 nan OFF
+9 32.0 ON
+10 29.0 ON
+11 27.0 OFF
+
+
+03: PASS
+0 80.0 FORWARD
+1 55.0 FORWARD
+2 49.0 SLOW
+3 30.0 SLOW
+4 20.0 SLOW
+5 19.0 STOP
+6 8.0 STOP
+7 60.0 FORWARD
+8 nan FAULT-STOP
+9 -5.0 FAULT-STOP
+10 100.0 FORWARD
+
+
+04: syntactic check only; TensorFlow absent in local verification environment. Execute in compatible Colab runtime.
+
+05: PASS
+baseline accuracy 0.892 bytes 1325358 nodes 16168 median ms 6.70446100002664
+compact accuracy 0.832 bytes 35600 nodes 371 median ms 1.1257545000376012
+
+
+06: PASS
+RBF 0.972027972027972 bytes 30125 ms 1.6161925000233168
+support vectors 107
+Linear 0.972027972027972 bytes 1942 ms 0.18830350001053375
+linear weights 30
+
+
+07: PASS
+0 25.0 55 True NORMAL
+2 26.0 60 True NORMAL
+4 29.0 71 True HIGH
+6 30.0 69 True HIGH
+8 31.0 74 True HIGH
+10 nan 65 False FAULT
+12 28.0 85 False FAULT
+14 27.0 62 True NORMAL
+valid fraction 0.75
+
+
+08: PASS
+0 6000.0 102.9 CLEAR
+1 3000.0 51.45 CLEAR
+2 1500.0 25.72 CLEAR
+3 1100.0 18.86 OBSTACLE
+4 500.0 8.57 OBSTACLE
+5 nan nan FAULT
+6 0.0 nan FAULT
+
+
+09: PASS
+0 90000 0.5 102 ON
+1 40000 1.0 205 ON
+2 25000 1.429 292 ON
+3 15000 2.0 409 ON
+4 9000 2.632 538 OFF
+5 4000 3.571 731 OFF
+6 2000 4.167 852 OFF
+7 12000 2.273 465 OFF
+8 35000 1.111 227 ON
+
+
+10: PASS
+accuracy 0.83
+1 median ms 0.033400500001334876 p95 ms 0.1076462499554508 samples/s 29939.671560606406
+16 median ms 0.03348550001192052 p95 ms 0.13142734996449687 samples/s 477818.7572024951
+64 median ms 0.03267900001446833 p95 ms 0.10101230002419469 samples/s 1958444.2599732117
+400 median ms 0.03993999996509956 p95 ms 0.17081320002034764 samples/s 10015022.542552045
+
+
+11: PASS
+Pi scenario active W 3.0 idle W 1.0 total J 18.0 J/inference 0.18
+Jetson scenario active W 6.0 idle W 2.0 total J 26.0 J/inference 0.26
+
+
+12: PASS
+inference median ms 0.03741599999784739
+modeled response median/p95/max 7.2040072780652205 11.569389003356822 11.996875834330407
+misses 46 of 200 rate 0.23
+
+
+13: PASS
+raw accuracy 0.9813333333333333
+['STOP', 'LEFT', 'RIGHT', 'FORWARD']
+[[ 54   0   1   0]
+ [  0  54   6   0]
+ [  0   0  64   0]
+ [  0   0   0 196]]
+guarded accuracy 0.984
+[10 80 80] STOP
+[35 80 20] LEFT
+[nan 50. 50.] STOP
